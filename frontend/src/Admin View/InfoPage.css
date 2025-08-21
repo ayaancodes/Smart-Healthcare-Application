@@ -1,0 +1,111 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    background-color: #f4efe6;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Layout - Three Sections (Left Bigger, Two Right Smaller) */
+.info-page-container {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1500px;
+    gap: 20px;
+}
+
+/* Left Section - Main Content (Wider) */
+.info-section {
+    background-color: #fffaf0;
+    color: #5a4632;
+    width: 60%;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Right Sections - Recently Registered & Camps (Smaller) */
+.patients-section, .camps-section {
+    background-color: #e8dcc7;
+    color: #5a4632;
+    width: 20%;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Header - Reduced Text Size */
+.info-header {
+    background-color: #a68968;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1.5em; /* Reduced from 1.8em */
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.info-header p {
+    font-size: 1em; /* Reduced text size for better balance */
+    margin-top: 5px;
+}
+
+/* Buttons */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.info-button {
+    background-color: #8b6f47;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 500;
+    padding: 15px 45px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 260px;
+}
+
+.info-button:hover {
+    background-color: #715939;
+    transform: translateY(-2px);
+}
+
+/* Patients & Camps Lists */
+.patients-list, .camps-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.patient-item, .camp-item {
+    background-color: #d5bda4;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.95em; /* Slightly smaller text */
+    font-weight: 500;
+}
+
+.camp-item span {
+    font-size: 0.85em;
+    font-weight: 400;
+    display: block;
+    margin-top: 3px;
+}

@@ -1,0 +1,37 @@
+.thank-you-container {
+    background-color: #282c34; /* Dark background */
+    color: white; /* White text */
+    padding: 30px; 
+    border-radius: 12px; /* Smoother corners */
+    text-align: center;
+    max-width: 500px; /* Prevent excessive width on large screens */
+    margin: 50px auto; /* Center the container */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold; /* To make header stand out */
+    margin-bottom: 10px;
+}
+
+.message {
+    font-size: 1.3em; 
+    line-height: 1.4; /* Improve readability */
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 600px) {
+    .thank-you-container {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .message {
+        font-size: 1.2em;
+    }
+}

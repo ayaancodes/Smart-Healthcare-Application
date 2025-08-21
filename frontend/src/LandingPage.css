@@ -1,0 +1,35 @@
+.landing-page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Full height of the viewport */
+    background-color: #282c34; /* Dark background */
+    color: white; /* White text */
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em; /* Large font size for the welcome message */
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.5em; /* Medium font size for the description */
+    margin-bottom: 40px;
+}
+
+.sign-in-button {
+    background-color: #007bff; /* Blue button */
+    color: white;
+    font-size: 1.5em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sign-in-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+} 

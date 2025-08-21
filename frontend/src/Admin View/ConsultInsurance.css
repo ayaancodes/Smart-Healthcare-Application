@@ -1,0 +1,13 @@
+.consultation-container {
+    background-color: white;
+    color: red;
+    text-align: center;
+    padding: 50px;
+    border: 2px solid red;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+} 
